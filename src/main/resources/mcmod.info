@@ -1,0 +1,18 @@
+[
+{
+  "modid": "radiogaga",
+  "name": "Radio Ga Ga",
+  "description": "ALL WE HEAR IS RADIO GAGA",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["clemdefrance", "Freddie Mercury"],
+  "credits": "to astra RP",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": [
+    "voicechat"
+  ]
+}
+]
